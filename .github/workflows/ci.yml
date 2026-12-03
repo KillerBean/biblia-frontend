@@ -5,7 +5,8 @@ on:
   pull_request:
     branches: [master]
     types: [opened, synchronize, reopened, ready_for_review]
-    paths-ignore: ['**.md', 'docs/**']
+    # Sem paths-ignore: "Analyze, test and build" é check obrigatório do ruleset
+    # da default; PR só de docs sem o check ficaria bloqueado.
   workflow_dispatch:
 
 permissions:
